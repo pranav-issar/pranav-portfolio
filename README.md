@@ -88,7 +88,7 @@ Worked across multiple product development initiatives, contributing to backend 
 
 **Project:** Cloverleaf
 
-### Alpha Fortress – Nigeria-Based Remittance Platform (World Bank-Related)
+## Alpha Fortress – Nigeria-Based Remittance Platform (World Bank-Related)
 
 **Role:** Senior Technical Lead | June 2018 – September 2021
 
