@@ -63,6 +63,8 @@ Worked across multiple product development initiatives, contributing to backend 
 - Handled team coordination and client requirement gathering.
 - Contributed to technical planning and application development.
 
+**Project:** Nigeria based World Bank for Remittance 
+
 ### Technical Lead — Cuberoot Technologies Private Limited
 **April 2017 – June 2018**
 
