@@ -97,9 +97,25 @@ Worked across multiple product development initiatives, contributing to backend 
 ### Senior PHP Developer — Career Orbits ePortals Pvt. Ltd.
 **October 2010 – April 2012**
 
-- Developed and maintained web applications.
-- Handled database development, optimization and maintenance.
-- Worked on an educational examination preparation platform.
+Developed and maintained an online examination preparation platform for students preparing for IIT-JEE, NEET and other competitive examinations.
+
+**Platform Architecture & Responsibilities**
+
+- **Online Test Series:** Developed using Core PHP, supporting Computer-Based Tests (CBT) and examination workflows.
+- **Website & Content Management:** Developed the main website and blog functionality using Joomla CMS.
+- **E-commerce Platform:** Worked on the Magento-based e-commerce platform.
+
+**Key Technical Contributions**
+
+- Integrated three independent platforms: Core PHP, Joomla and Magento.
+- Addressed cross-platform session management to provide a consistent user experience across all three applications.
+- Worked on database design, maintenance and optimization for a large question-and-answer database supporting CBT examinations.
+- Developed and maintained examination-related functionality and backend workflows.
+- Worked on payment gateway integration and session management.
+
+**Key Technical Challenge**
+
+Maintaining seamless user sessions across three independently developed platforms while managing a large examination database containing questions and answers for multiple competitive examinations.
 
 ### PHP Developer — Pelsoft Labs Private Limited
 **March 2010 – September 2010**
