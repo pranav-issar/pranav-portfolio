@@ -88,13 +88,18 @@ Worked across multiple product development initiatives, contributing to backend 
 
 **Project:** Cloverleaf
 
-## Senior Technical Lead — Alpha Fortress Private Limited
-**June 2018 – September 2021**
+### Alpha Fortress – Nigeria-Based Remittance Platform (World Bank-Related)
 
-- Handled technical responsibilities involving application architecture and development.
-- Worked on architecture, API development and database design.
-- Participated in client requirement gathering and technical planning.
-- Coordinated development activities and team responsibilities.
+**Role:** Senior Technical Lead | June 2018 – September 2021
+
+Worked on a remittance platform that integrated with banking systems to support real-time money transfers.
+
+**Key Responsibilities:**
+- Designed and developed RESTful APIs using Laravel to integrate with external bank APIs.
+- Implemented API integrations to enable real-time remittance transactions between the platform and banking systems.
+- Contributed to application architecture and database design.
+- Led backend development and handled technical requirements.
+- Worked on API communication and integration workflows with banking partners.
 
 **Key Project: Nigeria-Based World Bank Remittance Project**
 
