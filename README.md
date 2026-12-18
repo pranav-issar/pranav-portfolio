@@ -44,8 +44,11 @@ Worked across multiple product development initiatives, contributing to backend 
 - Contributed to backend architecture, database optimization and technical delivery.
 
 **3. Kitchen Panel**
-- Worked on the development of a kitchen management application.
-- Contributed to backend development and integration with restaurant operations workflows.
+- Worked on a kitchen order management system integrated with the delivery workflow.
+- Implemented order notification functionality, triggering an audible bell alert in the kitchen when a delivery person accepted an order.
+- Supported the kitchen order lifecycle: Accept → Start Preparing → Ready → Dispatched.
+- Contributed to backend workflows and coordination between delivery personnel and kitchen operations.
+- Helped streamline order processing and improve communication between delivery and kitchen teams.
 
 ### Technical Lead — OnSumaye Web Solutions
 **September 2021 – February 2023**
