@@ -28,11 +28,24 @@ Throughout my career, I have progressed from hands-on software development to le
 ### Technical Manager — AutomatedPros
 **March 2023 – August 2026**
 
-- Architected scalable RESTful APIs using Laravel for a hyperlocal e-commerce and live order-delivery platform.
-- Worked with MongoDB for transactional logs, dynamic menus and unstructured data.
+Worked across multiple product development initiatives, contributing to backend architecture, application development, technical leadership, database optimization and engineering delivery.
+
+**Key Projects**
+
+**1. Orderific**
+- Worked on a B2C restaurant ordering platform built using Laravel.
+- Contributed to restaurant onboarding, menu and item management, and customer ordering workflows.
+- Worked on backend application development and business logic.
+
+**2. DeliveryDart — Technical Lead**
+- Led technical development of a hyperlocal e-commerce and live order-delivery platform.
+- Architected scalable RESTful APIs using Laravel.
+- Worked with MongoDB to manage transactional logs, dynamic menus and unstructured data.
 - Contributed to backend architecture, database optimization and technical delivery.
 
-**Project:** Delivert Dart
+**3. Kitchen Panel**
+- Worked on the development of a kitchen management application.
+- Contributed to backend development and integration with restaurant operations workflows.
 
 ### Technical Lead — OnSumaye Web Solutions
 **September 2021 – February 2023**
