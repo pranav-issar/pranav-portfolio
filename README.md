@@ -88,9 +88,8 @@ Worked across multiple product development initiatives, contributing to backend 
 
 **Project:** Cloverleaf
 
-## Alpha Fortress – Nigeria-Based Remittance Platform (World Bank-Related)
-
-**Role:** Senior Technical Lead | June 2018 – September 2021
+## Senior Laravel Developer - Alpha Fortress
+**June 2018 – September 2021**
 
 Worked on a remittance platform that integrated with banking systems to support real-time money transfers.
 
@@ -107,20 +106,20 @@ Worked on a remittance platform that integrated with banking systems to support 
 - Worked on API design and development.
 - Handled database design and related technical responsibilities.
 
-## Technical Lead — Cuberoot Technologies Private Limited
+## Senior PHP Developer — Cuberoot Technologies Private Limited
 **April 2017 – June 2018**
 
 - Worked in a technical leadership role involving software development and project delivery.
 - Contributed to technical implementation and development activities.
 
-## Technical Lead — TechJockey Infotech Private Limited
+## PHP Developer — TechJockey Infotech Private Limited
 **April 2016 – April 2017**
 
 - Managed a development team of five members.
 - Handled project management and development coordination.
 - Managed basic AWS server administration and related server management responsibilities.
 
-## Team Leader — Golden Phoenix
+## PHP Developer/Senior PHP Developer — Golden Phoenix
 **August 2013 – March 2016**
 
 - Managed project execution and hands-on development.
@@ -135,7 +134,7 @@ Worked on a remittance platform that integrated with banking systems to support 
 - Coordinated a team of four members, including designers and SEO professionals.
 - Worked with clients including DLF, Paras Dews and Homestead.
 
-## Senior PHP Developer — Career Orbits ePortals Pvt. Ltd.
+## PHP Developer — Career Orbits ePortals Pvt. Ltd.
 **October 2010 – April 2012**
 
 Developed and maintained an online examination preparation platform for students preparing for IIT-JEE, NEET and other competitive examinations.
