@@ -1,85 +1,147 @@
 # Pranav Issar
-### Senior Laravel Developer | Technical Lead
+### Senior Laravel Developer | Technical Lead | Technical Manager
 
-Senior Backend Developer and Technical Lead with 14 years of experience in designing, developing, maintaining and delivering scalable web applications and backend systems.
+Senior Software Development Professional with **18+ years of experience** in backend development, PHP application engineering, technical leadership and software delivery.
 
-Specialized in PHP, Laravel, REST API development, database design, application architecture and performance optimization. Experienced in leading development teams, mentoring developers, reviewing code and driving technical delivery.
+Specialized in PHP, Laravel, RESTful API development, database architecture, application performance optimization and scalable backend systems.
 
-Passionate about writing clean, maintainable code and building reliable software solutions that solve real-world business problems.
+Throughout my career, I have progressed from hands-on software development to leading engineering teams and managing technical delivery. I enjoy staying involved in development while driving architecture decisions, mentoring developers and delivering reliable software solutions.
 
 ---
 
-## Technical Expertise
+## Technical Skills
 
 | Category | Technologies |
 |---|---|
 | Backend Development | PHP, Laravel, Core PHP |
-| Frontend | HTML, CSS, JavaScript, Bootstrap, Tailwind CSS |
-| Databases | MySQL, PostgreSQL |
+| Frontend Development | HTML, CSS, JavaScript, Bootstrap, Tailwind CSS |
+| Databases | MySQL, PostgreSQL, MongoDB |
 | Caching & Queues | Redis, Laravel Queues, Jobs, Events & Listeners |
-| API Development | REST APIs, Laravel Sanctum, API Integrations |
+| API Development | REST APIs, Laravel Sanctum, Third-party Integrations |
 | Architecture | MVC, Service Layer, OOP, SOLID Principles |
-| DevOps & Tools | Git, GitHub, Docker, Linux |
+| CMS | Joomla, WordPress |
+| Cloud & DevOps | AWS, Docker, Linux, Git, GitHub |
 | Additional Skills | Python, FastAPI, Generative AI APIs |
 
-## Core Competencies
+## Professional Experience
 
-- Designing and developing scalable backend applications.
-- Building RESTful APIs and third-party integrations.
-- Database architecture, query optimization and indexing.
-- Application performance optimization and troubleshooting.
-- Writing reusable, maintainable and testable code.
-- Implementing authentication, authorization and security practices.
-- Developing asynchronous workflows using queues and background jobs.
-- Working with caching strategies and Redis.
-- Integrating payment gateways and external services.
+### Technical Manager — AutomatedPros
+**March 2023 – August 2026**
 
-## Technical Leadership
+- Architected scalable RESTful APIs using Laravel for a hyperlocal e-commerce and live order-delivery platform.
+- Worked with MongoDB for transactional logs, dynamic menus and unstructured data.
+- Contributed to backend architecture, database optimization and technical delivery.
 
-- Leading and mentoring backend development teams.
-- Defining technical approaches and development standards.
-- Conducting code reviews and maintaining code quality.
-- Breaking down business requirements into technical tasks.
-- Participating in application architecture and design decisions.
-- Coordinating development activities and ensuring timely delivery.
-- Troubleshooting complex production issues.
-- Collaborating with product, QA and cross-functional teams.
+**Project:** Delivert Dart
 
-## Professional Experience Highlights
+### Technical Lead — OnSumaye Web Solutions
+**September 2021 – February 2023**
 
-Experience working on diverse web-based platforms and business applications, including:
+- Led development activities and coordinated technical requirements.
+- Handled requirement gathering and solution planning.
+- Worked on application development using Laravel and Joomla CMS.
 
-- B2C restaurant ordering and management platforms.
-- E-commerce and business applications.
-- Payment gateway integrations and transaction workflows.
-- Educational platforms and content management systems.
-- API-driven applications and backend services.
-- Wallet and transaction-based application workflows.
+**Project:** Cloverleaf
 
-## Currently Expanding My Skills
+### Senior Technical Lead — Alpha Fortress Private Limited
+**June 2018 – September 2021**
 
-Exploring modern backend and AI application development technologies:
+- Managed development activities and technical responsibilities.
+- Handled team coordination and client requirement gathering.
+- Contributed to technical planning and application development.
+
+### Technical Lead — Cuberoot Technologies Private Limited
+**April 2017 – June 2018**
+
+- Worked in a technical leadership role involving software development and project delivery.
+
+### Technical Lead — TechJockey Infotech Private Limited
+**April 2016 – April 2017**
+
+- Managed a team of five members.
+- Handled project management and development coordination.
+- Managed server administration and AWS-related responsibilities.
+
+### Team Leader — Golden Phoenix
+**August 2013 – March 2016**
+
+- Managed project execution and hands-on development.
+- Gathered client requirements and proposed suitable technical solutions.
+- Coordinated and motivated team members to meet project deadlines.
+
+### Senior PHP Developer — Golden Phoenix
+**June 2012 – July 2013**
+
+- Developed PHP applications and handled technical responsibilities.
+- Coordinated a team of four members, including designers and SEO professionals.
+- Worked with clients including DLF, Paras Dews and Homestead.
+
+### Senior PHP Developer — Career Orbits ePortals Pvt. Ltd.
+**October 2010 – April 2012**
+
+- Developed and maintained web applications.
+- Handled database development, optimization and maintenance.
+- Worked on an educational examination preparation platform.
+
+### PHP Developer — Pelsoft Labs Private Limited
+**March 2010 – September 2010**
+
+- Developed PHP applications and handled client requirements.
+- Worked on database design, data flow diagrams and application development.
+
+### Software Developer — Silicon Biztech Pvt. Ltd.
+**August 2009 – March 2010**
+
+- Developed web applications using PHP and Joomla CMS.
+- Worked on database design and stored procedures.
+
+### Web Developer — Digital Offshore Solutions Pvt. Ltd.
+**October 2007 – August 2009**
+
+- Started professional software development career in web application development.
+
+---
+
+## Selected Project Experience
+
+- **Hyperlocal E-commerce & Delivery Platform:** Laravel-based backend APIs, dynamic menus, transactional data and live order-delivery workflows.
+- **Restaurant Ordering Platform:** Restaurant onboarding, menu management and customer ordering workflows.
+- **Educational Platform:** Examination preparation functionality, payment gateway integration, session management and question-answer database management.
+- **Wallet & Gaming Platform:** Backend workflows involving wallet management, transaction processing and settlement.
+
+## Technical Leadership & Management
+
+- Technical architecture and solution design.
+- Team leadership, mentoring and developer coordination.
+- Requirement gathering and technical analysis.
+- Code reviews and development standards.
+- Project planning and execution.
+- Database design and performance optimization.
+- Production troubleshooting and technical problem-solving.
+- Client communication and cross-functional collaboration.
+- AWS and server management.
+
+## Currently Expanding My Expertise
+
+Exploring modern backend and AI application engineering:
 
 - Python and FastAPI
 - Generative AI and LLM API integrations
+- Prompt Engineering
 - Retrieval-Augmented Generation (RAG)
 - Agentic AI application development
-- Cloud technologies and AWS
+- AWS cloud technologies
 
-*These are ongoing learning and development areas.*
+*These are ongoing learning and development areas, not claimed as established professional experience.*
 
-## Development Philosophy
+## Professional Approach
 
-- Clean code over unnecessary complexity.
-- Scalable architecture over short-term fixes.
-- Performance and security from the beginning.
-- Collaboration, ownership and continuous improvement.
+I believe in combining hands-on engineering with effective technical leadership, focusing on maintainable code, scalable architecture, performance, security and successful project delivery.
 
-## Connect With Me
+## Connect
 
-- **GitHub:** https://github.com/pranav-issar
 - **Portfolio:** https://github.com/pranav-issar/pranav-portfolio
 
 ---
 
-*Building reliable backend systems and leading engineering teams through practical, scalable technology solutions.*
+*Building scalable backend solutions and helping engineering teams deliver quality software.*
