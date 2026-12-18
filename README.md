@@ -1,15 +1,16 @@
 # Pranav Issar
-### Senior Laravel Developer | Technical Lead | Technical Manager
+### Technical Manager | Engineering Lead
+**Backend Engineering | Application Architecture | Laravel & API Development**
 
-**18+ Years of Experience | Backend Engineering | Technical Leadership | Application Architecture**
+**18+ Years of Experience | Technical Leadership | Software Delivery**
 
 Senior Software Development Professional with 18+ years of experience designing, developing and delivering web applications, backend systems and business-critical platforms.
 
-Strong expertise in PHP, Laravel, Core PHP, RESTful API development, database architecture, application optimization and system integration.
+Strong hands-on background in PHP, Laravel, Core PHP, RESTful API development, database architecture, application optimization and third-party integrations.
 
-Progressed from hands-on software development to technical leadership and management roles, with experience leading teams of up to 10–15 members, driving technical decisions, gathering business requirements and managing software delivery.
+Progressed from software development to technical leadership and management, with experience leading teams of up to 10–15 members, driving technical decisions, translating business requirements into technical solutions and managing end-to-end software delivery.
 
-I combine hands-on engineering expertise with practical technical leadership to build maintainable, reliable software solutions.
+I combine practical engineering experience with technical leadership to build maintainable applications and help teams deliver reliable software.
 
 ---
 
@@ -21,7 +22,7 @@ I combine hands-on engineering expertise with practical technical leadership to 
 | Frontend Development | HTML, CSS, JavaScript, Bootstrap, Tailwind CSS |
 | Databases | MySQL, PostgreSQL, MongoDB |
 | Caching & Queues | Redis, Laravel Queues, Jobs, Events & Listeners |
-| API Development | RESTful APIs, Third-party API Integrations |
+| API Development | RESTful APIs, Laravel Sanctum, Third-party Integrations |
 | Architecture | MVC, Service Layer, OOP, SOLID Principles |
 | CMS & E-commerce | Joomla, WordPress, Magento |
 | Cloud & DevOps | AWS (Basic Server Administration), Docker, Linux, Git, GitHub |
@@ -33,22 +34,22 @@ I combine hands-on engineering expertise with practical technical leadership to 
 ### Technical Manager — AutomatedPros
 **March 2023 – August 2026**
 
-Worked across multiple product development initiatives, contributing to backend architecture, application development, technical leadership, database optimization and engineering delivery.
+Worked across multiple product development initiatives, with responsibilities spanning backend architecture, application development, technical leadership, database optimization and engineering delivery.
 
-**Key Projects**
+**Selected Projects**
 
-**1. Orderific — Restaurant Ordering & Management Platform**
+#### 1. Orderific — Restaurant Ordering & Management Platform
 
-Website: [orderific.com](https://orderific.com/)
+**Website:** [orderific.com](https://orderific.com/)
 
 - Worked on a B2C restaurant ordering platform developed using Laravel.
-- Contributed to restaurant onboarding and management functionality.
-- Developed and maintained menu and item management workflows.
-- Worked on customer ordering functionality and backend business logic.
+- Developed and maintained restaurant onboarding and management functionality.
+- Worked on menu and item management workflows.
+- Contributed to customer ordering functionality and backend business logic.
 
-**2. DeliveryDart — Hyperlocal E-commerce & Delivery Platform**
+#### 2. DeliveryDart — Hyperlocal E-commerce & Delivery Platform
 
-App: [DeliveryDart on Apple App Store](https://apps.apple.com/ae/app/deliverydart/id6479204140?platform=ipad)
+**App:** [DeliveryDart on Apple App Store](https://apps.apple.com/ae/app/deliverydart/id6479204140?platform=ipad)
 
 **Role: Technical Lead**
 
@@ -56,14 +57,14 @@ App: [DeliveryDart on Apple App Store](https://apps.apple.com/ae/app/deliverydar
 - Architected and developed RESTful APIs using Laravel.
 - Worked with MongoDB for transactional logs, dynamic menus and unstructured data.
 - Contributed to backend architecture and database optimization.
-- Coordinated technical development and delivery activities.
+- Coordinated technical implementation and delivery activities.
 
-**3. Kitchen Panel — Kitchen Order Management System**
+#### 3. Kitchen Panel — Kitchen Order Management System
 
-- Worked on a kitchen order management system integrated with the delivery workflow.
+- Developed backend workflows connecting delivery personnel with kitchen operations.
 - Implemented an audible kitchen notification when a delivery person accepted an order.
-- Supported the order lifecycle: Accept Order, Start Preparing, Mark as Ready and Dispatch.
-- Contributed to backend workflows connecting delivery personnel with kitchen operations.
+- Supported the kitchen order lifecycle: Accept Order, Start Preparing, Mark as Ready and Dispatch.
+- Contributed to order processing and communication workflows between delivery and kitchen teams.
 
 ---
 
@@ -83,14 +84,14 @@ App: [DeliveryDart on Apple App Store](https://apps.apple.com/ae/app/deliverydar
 
 Worked on a Nigeria-based remittance platform integrating with banking systems to support real-time money transfers.
 
-**Key Project: Nigeria-Based World Bank-Related Remittance Platform**
+**Key Project: Nigeria-Based Remittance Platform (World Bank-Related)**
 
 - Contributed to application architecture and technical solution design.
 - Designed and developed RESTful APIs using Laravel.
 - Integrated external bank APIs to support real-time remittance transactions.
 - Worked on API communication and integration workflows with banking partners.
 - Handled database design and backend technical responsibilities.
-- Led backend development and handled technical requirements.
+- Led backend development and addressed technical requirements.
 
 ---
 
@@ -111,37 +112,37 @@ Worked on a Nigeria-based remittance platform integrating with banking systems t
 
 ---
 
-### Team Leader — Golden Phoenix
-**August 2013 – March 2016**
+## Earlier Career Experience (2007–2016)
 
-- Managed project execution and hands-on development.
-- Gathered client requirements and recommended suitable technical solutions.
-- Coordinated development activities and motivated team members.
-- Managed project responsibilities under delivery timelines.
+Built a strong foundation in PHP development, CMS platforms, e-commerce, database design, client requirements and team coordination.
 
-**Selected Clients:** DLF, Paras Dews and Homestead.
+| Company | Position | Period |
+|---|---|---|
+| Golden Phoenix | Team Leader | August 2013 – March 2016 |
+| Golden Phoenix | Senior PHP Developer | June 2012 – July 2013 |
+| Career Orbits ePortals Pvt. Ltd. | Senior PHP Developer | October 2010 – April 2012 |
+| Pelsoft Labs Private Limited | PHP Developer | March 2010 – September 2010 |
+| Silicon Biztech Pvt. Ltd. | Software Developer | August 2009 – March 2010 |
+| Digital Offshore Solutions Pvt. Ltd. | Web Developer | October 2007 – August 2009 |
 
----
+**Additional responsibilities and experience:**
 
-### Senior PHP Developer — Golden Phoenix
-**June 2012 – July 2013**
-
-- Developed PHP applications and handled technical responsibilities.
-- Coordinated a team of four members, including designers and SEO professionals.
+- Managed project execution, client requirements and technical solution recommendations at Golden Phoenix.
+- Coordinated a team of four, including designers and SEO professionals.
 - Worked with clients including DLF, Paras Dews and Homestead.
+- Worked on PHP applications, Joomla CMS, database design, stored procedures and Data Flow Diagrams (DFDs).
 
 ---
 
-### Senior PHP Developer — Career Orbits ePortals Pvt. Ltd.
-**October 2010 – April 2012**
+## Featured Engineering Project — CareerOrbits
 
-**Project: CareerOrbits — Online Examination Preparation Platform**
+**Online Examination Preparation Platform**
 
-Website: [careerorbits.com](https://www.careerorbits.com/)
+**Website:** [careerorbits.com](https://www.careerorbits.com/)
 
 Developed and maintained an online examination preparation platform for students preparing for IIT-JEE, NEET and other competitive examinations.
 
-**Platform Architecture**
+### Platform Architecture
 
 | Platform | Technology | Purpose |
 |---|---|---|
@@ -149,56 +150,57 @@ Developed and maintained an online examination preparation platform for students
 | Main Website & Blogs | Joomla CMS | Website and content management |
 | E-commerce | Magento | Online commerce functionality |
 
-**Key Contributions**
+### Key Technical Contributions
 
 - Developed online examination and test series functionality using Core PHP.
-- Worked on the main website and blog functionality using Joomla.
+- Worked on website and blog functionality using Joomla.
 - Worked on the Magento-based e-commerce platform.
 - Integrated three independent platforms to provide a consistent user experience.
 - Addressed cross-platform session management across Core PHP, Joomla and Magento.
 - Worked on database design, maintenance and optimization for a large question-and-answer database supporting CBT examinations.
 - Contributed to payment gateway integration and backend development.
 
-**Major Engineering Challenge:** Maintaining seamless user sessions across three independent platforms while managing a large examination database containing questions and answers for multiple competitive examinations.
+**Major Engineering Challenge**
+
+Maintaining consistent user sessions across three independent platforms while supporting a large examination database containing questions and answers for multiple competitive examinations.
 
 ---
 
-### PHP Developer — Pelsoft Labs Private Limited
-**March 2010 – September 2010**
+## Architecture & Engineering Experience
 
-- Developed PHP applications and handled client requirements.
-- Worked on database design and Data Flow Diagrams (DFDs).
-- Contributed to application development and database implementation.
+### DeliveryDart — High-Level System View
 
----
+The following diagram represents the known application components and workflows, not a complete production infrastructure diagram.
 
-### Software Developer — Silicon Biztech Pvt. Ltd.
-**August 2009 – March 2010**
+```mermaid
+flowchart TD
+    A[Delivery Application] --> B[Laravel REST APIs]
+    C[Kitchen Panel] --> B
+    B --> D[Order and Delivery Workflows]
+    D --> E[MongoDB]
+    E --> F[Transactional Logs]
+    E --> G[Dynamic Menu and Unstructured Data]
+    D --> C
+```
 
-- Developed web applications using PHP and Joomla CMS.
-- Worked on database design and stored procedures.
+### Remittance Platform — Bank API Integration
 
----
+High-level representation of the Laravel and banking API integration workflow.
 
-### Web Developer — Digital Offshore Solutions Pvt. Ltd.
-**October 2007 – August 2009**
+```mermaid
+sequenceDiagram
+    participant P as Remittance Platform
+    participant L as Laravel Backend
+    participant B as External Bank API
+    participant D as Application Database
 
-- Started professional software development career in web application development.
-
----
-
-## Core Engineering Capabilities
-
-- Backend application architecture and development.
-- RESTful API design and third-party integrations.
-- Database design, optimization and query performance.
-- Cross-platform application integration and session management.
-- Asynchronous processing and background job workflows.
-- Redis caching and application performance optimization.
-- Payment gateway and transaction workflow integration.
-- Real-time order management and notification workflows.
-- Production troubleshooting and application maintenance.
-- Building maintainable and reusable application components.
+    P->>L: Remittance request
+    L->>D: Process transaction data
+    L->>B: API request
+    B-->>L: Bank API response
+    L->>D: Store transaction result
+    L-->>P: Return transaction response
+```
 
 ---
 
@@ -227,7 +229,7 @@ Exploring modern backend and AI application engineering technologies:
 - Agentic AI application development
 - AWS cloud technologies
 
-*These are ongoing learning and development areas.*
+*These are ongoing learning and development areas, not claimed as professional project experience.*
 
 ---
 
@@ -241,7 +243,9 @@ My approach combines hands-on development, technical problem-solving, team colla
 
 ## Connect With Me
 
-- **GitHub Portfolio:** [pranav-issar/pranav-portfolio](https://github.com/pranav-issar/pranav-portfolio)
+- **LinkedIn:** [linkedin.com/in/pranav-issar-a226bb1b](https://www.linkedin.com/in/pranav-issar-a226bb1b/)
+- **Email:** [pranavissar19@gmail.com](mailto:pranavissar19@gmail.com)
+- **Location:** Noida / Greater Noida, Delhi NCR, India
 
 ---
 
