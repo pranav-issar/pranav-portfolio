@@ -228,7 +228,7 @@ Exploring modern backend and AI application engineering technologies:
 - Retrieval-Augmented Generation (RAG)
 - Agentic AI application development
 - AWS cloud technologies
-- **Featured AI Prototype:** [ai-order-resolution-api](https://github.com) — FastAPI microservice using LLMs and Pydantic structured outputs to automate delivery support ticket triage.
+- **Featured AI Prototype:** [ai-order-resolution-api](https://github.com/pranav-issar/ai-order-resolution-api) — FastAPI microservice using LLMs and Pydantic structured outputs to automate delivery support ticket triage.
 
 
 *These are ongoing learning and development areas, not claimed as professional project experience.*
