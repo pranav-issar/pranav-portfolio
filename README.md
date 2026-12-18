@@ -1,4 +1,3 @@
-# pranav-portfolio
 # Pranav Issar
 ### Senior Laravel Developer | Technical Lead
 
